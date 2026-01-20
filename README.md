@@ -299,8 +299,3 @@ npx prisma generate
 **CORS Error**
 - Verify `FRONTEND_URL` in `.env`
 - Check CORS configuration in `server.js`
-
-## 📝 License
-
-ISC
-
